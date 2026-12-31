@@ -160,6 +160,18 @@ themselves. Installers are unsigned.
 
 ## Getting started
 
+| | Mac and Linux | Windows |
+| --- | --- | --- |
+| Install | `sh setup.sh` | `powershell -ExecutionPolicy Bypass -File setup.ps1` |
+| Upgrade | `sh upgrade.sh` | `powershell -ExecutionPolicy Bypass -File upgrade.ps1` |
+
+Run these in this folder. Setup builds and tests OBS Fleet, opens it once to check that its
+pages work, installs it for your user account and then deletes the build files and downloaded
+packages. Node is used if you have it; otherwise it downloads a copy and deletes that too. Your
+instances and settings are not touched. Upgrading does nothing when there is nothing new; `--check` (`-Check`) only looks.
+
+To work on it instead:
+
 ```bash
 npm install
 npm run dev
